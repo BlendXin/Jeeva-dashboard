@@ -4,3 +4,5 @@ node_modules/
 dist/
 *.csv
 .DS_Store
+plain.json
+pass*.txt
