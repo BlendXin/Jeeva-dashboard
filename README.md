@@ -7,7 +7,7 @@ Project management, CRM, habits and money in one page.
 
 ## Where the data is
 
-This repository holds code and one locked file, `data.enc.json` (AES-256-GCM, key made from the owner's passcode). Client names and money records are never stored here in readable form. Never commit the passcode or an unlocked copy.
+This repository holds code and one locked file, `data.enc.json` (AES-256-GCM, key made from the owner's password). Client names and money records are never stored here in readable form. Never commit the password or an unlocked copy.
 
 - Opened inside Claude, entries save to the owner's private Claude storage.
 - Opened as a website, entries save only in that browser. **My data** copies them to another device by copy and paste. Ask AI and Google Calendar work only inside Claude.
