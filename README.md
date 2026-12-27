@@ -10,8 +10,12 @@ Project management, CRM, habits and money in one page.
 This repository holds code only, never client names or money records.
 
 - Opened inside Claude, entries save to the owner's private Claude storage.
-- Opened as a plain file or on another host, entries save only in that browser. There is no sign-in or syncing yet, and Ask AI and Google Calendar do not work there.
+- Opened as a website, entries save only in that browser. **My data** copies them to another device by copy and paste. Ask AI and Google Calendar work only inside Claude.
+
+## Launch with GitHub Pages
+
+Settings > Pages > Deploy from a branch > `main`, `/ (root)` > Save.
 
 ## Next step
 
-Add sign-in and a database (Supabase) before putting this on a public web address. Never commit keys or client data.
+Add sign-in and a shared database so phone and Mac stay in sync by themselves. Never commit keys or client data.
